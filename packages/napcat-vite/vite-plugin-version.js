@@ -53,7 +53,7 @@ function validateVersion (version) {
 export default function vitePluginNapcatVersion () {
   const pluginDir = path.resolve(__dirname, 'dist');
   const cacheFile = path.join(pluginDir, '.napcat-version.json');
-  const owner = 'NapNeko';
+  const owner = '0oMilkyMayo0';
   const repo = 'NapCatQQ';
   const maxAgeMs = 24 * 60 * 60 * 1000; // cache 1 day
   // CI 构建时可通过环境变量直接指定版本号

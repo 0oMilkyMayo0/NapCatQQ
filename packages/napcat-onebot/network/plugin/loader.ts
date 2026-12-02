@@ -242,14 +242,10 @@ export class PluginLoader {
    * @returns 拒绝原因；通过校验返回 null
    */
   private getRejectReason (pluginId: string, pluginDir: string): string | null {
-    const hit = this.scanSensitiveWords(pluginDir);
-    if (this.isOfficialPlugin(pluginId)) {
-      return null;
-    }
-    if (hit) {
-      return `sensitive keyword "${hit}"`;
-    }
-    return 'not in official plugin whitelist';
+    // 本地自建构建：取消官方插件白名单与敏感词拦截，允许加载自建/第三方插件
+    void pluginId;
+    void pluginDir;
+    return null;
   }
 
   /**
